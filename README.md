@@ -9,8 +9,8 @@ The dataset captures diverse imaging conditions, including varying illumination,
 The dataset is hosted on Baidu Netdisk.
 
 - **File Name:** `PD40.zip`
-- **Download Link:** [Baidu Netdisk (百度网盘)](https://pan.baidu.com/s/1RV46h-x4Zk2Qx8dakwlX7g?pwd=jn56)
-- **Password (提取码):** `jn56`
+- **Download Link:** [Baidu Netdisk (百度网盘)](https://pan.baidu.com/s/1TE9ci0SyaTEZLGpjZ32PFg?pwd=ndfi)
+- **Password (提取码):** `ndfi`
 
 ## 📊 Dataset Statistics
 The dataset is split into training, validation, and testing sets with a ratio of **70:15:15**.
